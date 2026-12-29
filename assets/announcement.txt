@@ -1,0 +1,4 @@
+Welcome to LED Brick Bounce! Catch the ball, break the wall, and never let it
+fall.
+
+Serve the ball!
