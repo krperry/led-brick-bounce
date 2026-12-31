@@ -1,6 +1,6 @@
 [project]
 name = "led-brick-bounce"
-version = "1.0.0"
+version = "1.1.0"
 description = "Two brick games of 1979 and 1980 and new walls, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
